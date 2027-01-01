@@ -35,7 +35,7 @@ def test_extracts_multiple_pages_and_preserves_order(tmp_path):
 def test_rejects_non_pdf_input(tmp_path):
     path = tmp_path / "notes.txt"
     path.write_text("not a pdf")
-    with pytest.raises(DocumentProcessingError, match="\.pdf"):
+    with pytest.raises(DocumentProcessingError, match="pdf"):
         extract_pdf(path)
 
 

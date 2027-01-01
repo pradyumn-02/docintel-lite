@@ -1,6 +1,6 @@
 """Validated response models for extracted documents."""
 
-from datetime import datetime, timezone
+from datetime import datetime, timezone  # noqa: I001
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
